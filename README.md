@@ -25,7 +25,7 @@
 | Name | Role |
 |---|---|
 | **Yogesh Mondhe** | Team Leader |
-| **Khushi Wanjari** | Team Member |
+
 
 ## Problem statement
 
